@@ -1,0 +1,78 @@
+/* Navigation.css */
+
+.custom-navbar {
+  background-color: #1f1f1f !important;
+  padding: 12px 32px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* เมนูด้านซ้าย */
+.custom-link {
+  color: #ffffff !important;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.custom-link:hover {
+  background-color: #2e7d32;
+  border-color: #4caf50;
+  box-shadow: 0 0 10px rgba(76, 175, 80, 0.5);
+  transform: scale(1.1);
+}
+
+/* ฟอร์มค้นหา + ปุ่มด้านขวา */
+.custom-form {
+  gap: 10px; /* ระยะห่างระหว่าง input กับปุ่ม */
+}
+
+.form-control {
+  border-radius: 8px;
+  width: 220px;
+  padding: 8px 12px;
+  font-size: 16px;
+  transition: box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 8px #4caf50;
+  border-color: #4caf50;
+  outline: none;
+}
+
+/* ปุ่มทุกปุ่มที่กำหนดคลาสนี้ */
+.custom-button {
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  font-weight: 600;
+  padding: 8px 16px;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.custom-button:hover {
+  transform: scale(1.05);
+  border-color: #ffffff;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+}
+
+.custom-button:active {
+  transform: scale(0.95);
+  box-shadow: none;
+}
+
+/* แก้ปุ่ม login/signup ให้มีสีฟ้าเข้มเท่ๆ */
+.btn-primary.custom-button {
+  background-color: #2962ff;
+  border-color: #2962ff;
+}
+
+.btn-primary.custom-button:hover {
+  background-color: #0039cb;
+  border-color: #0039cb;
+  box-shadow: 0 0 15px #0039cb;
+}
